@@ -1,0 +1,296 @@
+/* assets/style.css */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    color: #000;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Header & Nav */
+.header {
+    background-color: #ab0808;
+    /* The classic Sarkari Red */
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: bold;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.header p {
+    margin: 5px 0 0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.nav-bar {
+    background-color: #000;
+    padding: 8px 0;
+    text-align: center;
+    border-bottom: 3px solid #666;
+}
+
+.nav-bar a {
+    color: white;
+    margin: 0 10px;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.nav-bar a:hover {
+    color: #ccc;
+}
+
+/* Grid of Colorful Buttons */
+.imp-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 10px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.color-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 15px 5px;
+    min-height: 50px;
+    border-radius: 4px;
+    line-height: 1.4;
+}
+
+.color-box a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Specific Colors from Screenshot */
+.bg-red {
+    background-color: #ff0000;
+}
+
+.bg-orange {
+    background-color: #ff8800;
+}
+
+.bg-pink {
+    background-color: #ff00ff;
+}
+
+.bg-blue-dark {
+    background-color: #0000ff;
+}
+
+.bg-olive {
+    background-color: #808000;
+}
+
+.bg-blue-light {
+    background-color: #1e90ff;
+}
+
+.bg-brown {
+    background-color: #8b4513;
+}
+
+.bg-green {
+    background-color: #008000;
+}
+
+/* Main Columns */
+.columns-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    max-width: 1100px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.column {
+    border: 1px solid #777;
+    flex: 1;
+    min-width: 300px;
+    background: white;
+}
+
+.col-header {
+    background-color: #ff0000;
+    /* Red Header for column */
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    padding: 8px;
+    font-size: 18px;
+}
+
+.col-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.col-list li {
+    border-bottom: 1px solid #ddd;
+    padding: 8px 10px;
+    font-size: 14px;
+    text-align: start;
+    /* Links aligned left inside columns */
+}
+
+.col-list li a {
+    color: black;
+}
+
+.col-list li a:hover {
+    color: #ff0000;
+}
+
+.view-more {
+    display: block;
+    text-align: right;
+    padding: 5px 10px;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* Post Styling from previous turn */
+.post-container {
+    width: 95%;
+    max-width: 1000px;
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+
+.post-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.post-header h1 {
+    color: #ab0808;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.short-info {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.table-box {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+    border: 1px solid #ccc;
+}
+
+.table-box td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    vertical-align: top;
+}
+
+.table-header {
+    background-color: #ffcccc;
+    color: #ab0808;
+    font-weight: bold;
+    text-align: center;
+    font-size: 18px;
+    padding: 5px;
+}
+
+.section-head {
+    color: #008000;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.links-table {
+    width: 100%;
+    text-align: center;
+    border: 1px solid #ab0808;
+}
+
+.links-table th {
+    background-color: #ff5e5e;
+    color: white;
+    padding: 10px;
+}
+
+.links-table td {
+    background-color: #ffeaea;
+    border: 1px solid white;
+    padding: 10px;
+}
+
+.links-table a {
+    color: blue;
+    font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .imp-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.footer-section {
+    background: #eee;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    border-top: 2px solid #ccc;
+}
+
+.footer-links {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.disclaimer {
+    font-size: 11px;
+    color: #555;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: justify;
+}
+
+/* Marquee */
+.marquee-container {
+    background: #000;
+    color: white;
+    padding: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
